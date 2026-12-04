@@ -77,7 +77,7 @@ body {
 
 .local-clock {
   color: var(--secondary);
-  font: .75rem/1.5 var(--mono);
+  font: .8125rem/1.5 var(--mono);
   font-variant-numeric: tabular-nums;
   letter-spacing: .025em;
 }
@@ -174,7 +174,7 @@ h1 {
 .activity-lines {
   margin-top: .8125rem;
   color: var(--secondary);
-  font: .75rem/1.65 var(--mono);
+  font: .8125rem/1.65 var(--mono);
 }
 
 .document-section {
@@ -262,7 +262,7 @@ h3 {
 
 .technologies, .post-entry time {
   color: var(--secondary);
-  font-size: .75rem;
+  font-size: .8125rem;
   line-height: 1.6;
 }
 
@@ -317,7 +317,7 @@ h3 {
 }
 
 .footer-meta {
-  font: .75rem/1.5 var(--mono);
+  font: .8125rem/1.5 var(--mono);
   white-space: nowrap;
 }
 
@@ -344,6 +344,17 @@ h3 {
 @media (max-width: 47.99rem) {
   .resource-link {
     min-height: 2.75rem;
+  }
+}
+
+@media (max-width: 24rem) {
+  .post-entry {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .post-entry time {
+    grid-area: auto;
+    justify-self: start;
   }
 }
 
