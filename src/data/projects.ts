@@ -10,11 +10,11 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    id: 'project-01',
-    title: 'Project 01',
-    description: 'Packed edges speed up graph scans but make inserts costly.',
-    technologies: ['Python', 'C++', 'CSR Graphs', 'Spatial Indexing'],
-    githubUrl: null,
+    id: 'bifrost',
+    title: 'Bifrost',
+    description: 'Share a Mac trackpad and keyboard with Windows over a paired LAN connection.',
+    technologies: ['Go', 'Core Graphics', 'Win32', 'mTLS', 'mDNS'],
+    githubUrl: 'https://github.com/jirugenpeak/bifrost',
   },
   {
     id: 'project-02',
