@@ -3,6 +3,7 @@ export type Project = {
   title: string
   description: string
   technologies: string[]
+  aiAssisted?: boolean
   githubUrl: string | null
   blogUrl?: string
   liveUrl?: string
@@ -14,6 +15,7 @@ export const projects: Project[] = [
     title: 'Bifrost',
     description: 'Share a Mac trackpad and keyboard with Windows over a paired LAN connection.',
     technologies: ['Go', 'Core Graphics', 'Win32', 'mTLS', 'mDNS'],
+    aiAssisted: true,
     githubUrl: 'https://github.com/jirugenpeak/bifrost',
   },
   {

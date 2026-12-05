@@ -10,7 +10,14 @@ export function Projects() {
         {projects.map((project) => (
           <li className="project-entry" key={project.id} id={project.id}>
             <div className="project-heading">
-              <h3>{project.title}</h3>
+              <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                <h3>{project.title}</h3>
+                {project.aiAssisted && (
+                  <span className="rounded-full border border-[var(--line)] px-1.5 py-0.5 text-[.6875rem] leading-none whitespace-nowrap text-[color:var(--secondary)]">
+                    AI-assisted
+                  </span>
+                )}
+              </div>
               <div className="project-links">
                 <ResourceLink label="GitHub" url={project.githubUrl} accessibleName={`${project.title} on GitHub`} showArrow />
                 <ResourceLink label="Blog" url={project.blogUrl ?? null} accessibleName={`Blog post about ${project.title}`} showArrow />
